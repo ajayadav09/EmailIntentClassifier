@@ -1,0 +1,841 @@
+reply_id,account_id,label,confidence,rationale
+RPL-0001,ACC-11013,interested but later,0.84,Defers a paid plan until a later quarter.
+RPL-0002,ACC-11070,Not interested,0.99,Explicitly declines interest.
+RPL-0003,ACC-10119,interested but later,0.84,Defers a paid plan until a later quarter.
+RPL-0004,ACC-10573,Interested but wrong person,0.99,Redirects the purchase decision to procurement.
+RPL-0005,ACC-10593,Interested but wrong person,0.99,Redirects the purchase decision to procurement.
+RPL-0006,ACC-10538,Out Of Office/Auto Reply,0.99,Out-of-office message promises a later reply.
+RPL-0007,ACC-10657,Not interested,0.99,Chose another tool and declines follow-up.
+RPL-0008,ACC-10291,Not interested,0.99,Requests removal from outreach.
+RPL-0009,ACC-11108,interested but later,0.93,Says they may revisit when it becomes a priority.
+RPL-0010,ACC-11074,Not interested,0.99,Explicitly declines interest.
+RPL-0011,ACC-10736,Interested,0.97,Says integrations are a deciding factor.
+RPL-0012,ACC-10954,Interested but wrong person,0.99,Identifies the IT lead as the buyer.
+RPL-0013,ACC-10150,interested but later,0.93,Says they may revisit when it becomes a priority.
+RPL-0014,ACC-11153,Not interested,0.99,Chose another tool and declines follow-up.
+RPL-0015,ACC-10123,Interested,0.94,Asks about team permissions for security review.
+RPL-0016,ACC-10122,Not interested,0.99,Already committed to another tool.
+RPL-0017,ACC-10947,Interested,0.97,Trials team tools and asks for a comparison.
+RPL-0018,ACC-10818,Not interested,0.99,Explicitly declines interest.
+RPL-0019,ACC-10887,interested but later,0.76,Likes the product but is staying on free for now.
+RPL-0020,ACC-10373,interested but later,0.96,Suggests revisiting after the planning cycle.
+RPL-0021,ACC-10853,interested but later,0.99,Interested but asks to revisit after the budget freeze.
+RPL-0022,ACC-10312,Interested but wrong person,0.95,Forwards the inquiry to the tooling decision-maker.
+RPL-0023,ACC-10375,Out Of Office/Auto Reply,0.99,Leave notice promises a later response.
+RPL-0024,ACC-11184,Ready to Buy,0.99,States readiness to move and requests a contract.
+RPL-0025,ACC-10144,Out Of Office/Auto Reply,0.99,Out-of-office message promises a later reply.
+RPL-0026,ACC-10027,Interested,0.98,Actively compares Notion with another tool.
+RPL-0027,ACC-11046,Interested,0.94,Asks about migration from an existing tool.
+RPL-0028,ACC-10899,Not interested,0.99,Chose another tool and declines follow-up.
+RPL-0029,ACC-10350,Interested but wrong person,0.99,Identifies the IT lead as the buyer.
+RPL-0030,ACC-10324,interested but later,0.99,Interested but asks to revisit after the budget freeze.
+RPL-0031,ACC-10370,Interested,0.97,Says integrations are a deciding factor.
+RPL-0032,ACC-11009,interested but later,0.93,Says they may revisit when it becomes a priority.
+RPL-0033,ACC-10752,No team buyers (school),0.98,"Asks about personal student use, not a team purchase."
+RPL-0034,ACC-10010,Out Of Office/Auto Reply,0.99,Out-of-office message promises a later reply.
+RPL-0035,ACC-10443,Interested,0.94,Asks about team permissions for security review.
+RPL-0036,ACC-10542,Interested,0.98,Actively compares Notion with another tool.
+RPL-0037,ACC-10238,Interested,0.86,Compares pricing while evaluating alternatives.
+RPL-0038,ACC-10816,Interested but wrong person,0.99,Identifies the IT lead as the buyer.
+RPL-0039,ACC-10409,Interested,0.90,Asks about a data-residency requirement.
+RPL-0040,ACC-10848,Interested but wrong person,0.99,Identifies the IT lead as the buyer.
+RPL-0041,ACC-10911,Interested,0.94,Asks about team permissions for security review.
+RPL-0042,ACC-10603,Not interested,0.99,Chose another tool and declines follow-up.
+RPL-0043,ACC-11081,Not interested,0.99,Rules out paying and asks for no follow-up.
+RPL-0044,ACC-10219,Interested,0.98,Actively compares Notion with another tool.
+RPL-0045,ACC-10197,Interested,0.94,Asks about migration from an existing tool.
+RPL-0046,ACC-10723,Out Of Office/Auto Reply,0.99,Out-of-office message promises a later reply.
+RPL-0047,ACC-10123,Ready to Buy,0.99,States readiness to move and requests a contract.
+RPL-0048,ACC-10461,Not interested,0.99,Rules out paying and asks for no follow-up.
+RPL-0049,ACC-10857,Interested but wrong person,0.99,Redirects the purchase decision to procurement.
+RPL-0050,ACC-11033,Interested,0.98,Actively compares Notion with another tool.
+RPL-0051,ACC-11082,Out Of Office/Auto Reply,0.99,Out-of-office message promises a later reply.
+RPL-0052,ACC-10932,Interested,0.97,Trials team tools and asks for a comparison.
+RPL-0053,ACC-10076,No team buyers (school),0.96,Asks for student Plus access for a club.
+RPL-0054,ACC-10867,Not interested,0.99,Already committed to another tool.
+RPL-0055,ACC-10716,Not interested,0.99,Explicitly declines interest.
+RPL-0056,ACC-10828,Interested,0.96,Asks which paid plan has needed security features.
+RPL-0057,ACC-10435,Interested but wrong person,0.99,Identifies the IT lead as the buyer.
+RPL-0058,ACC-10640,Out Of Office/Auto Reply,0.99,Leave notice promises a later response.
+RPL-0059,ACC-10350,Not interested,0.99,Explicitly declines interest.
+RPL-0060,ACC-10661,Interested,0.97,Trials team tools and asks for a comparison.
+RPL-0061,ACC-10491,interested but later,0.99,Interested but asks to revisit after the budget freeze.
+RPL-0062,ACC-10333,interested but later,0.97,Defers a discussion until after the reorganization.
+RPL-0063,ACC-11125,Ready to Buy,0.99,Requests an order form and gives a start date.
+RPL-0064,ACC-10555,Not interested,0.99,Already committed to another tool.
+RPL-0065,ACC-10814,Not interested,0.99,Already committed to another tool.
+RPL-0066,ACC-10309,Interested,0.98,Actively compares Notion with another tool.
+RPL-0067,ACC-10085,interested but later,0.96,Suggests revisiting after the planning cycle.
+RPL-0068,ACC-11033,Not interested,0.99,Rules out paying and asks for no follow-up.
+RPL-0069,ACC-10934,Not interested,0.99,Chose another tool and declines follow-up.
+RPL-0070,ACC-10562,interested but later,0.76,Likes the product but is staying on free for now.
+RPL-0071,ACC-11150,Ready to Buy,0.89,Requests a specific paid-plan quote and billing term.
+RPL-0072,ACC-11016,Out Of Office/Auto Reply,0.99,Out-of-office message promises a later reply.
+RPL-0073,ACC-10745,Not interested,0.99,Already committed to another tool.
+RPL-0074,ACC-10521,Not interested,0.99,Chose another tool and declines follow-up.
+RPL-0075,ACC-10380,Not interested,0.99,Requests removal from outreach.
+RPL-0076,ACC-10528,interested but later,0.99,Interested but asks to revisit after the budget freeze.
+RPL-0077,ACC-10892,Ready to Buy,0.94,Asks how to upgrade the whole team.
+RPL-0078,ACC-10066,Not interested,0.99,Requests removal from outreach.
+RPL-0079,ACC-10420,Not interested,0.99,Requests removal from outreach.
+RPL-0080,ACC-10232,Interested,0.94,Asks about team permissions for security review.
+RPL-0081,ACC-10054,Interested,0.94,Asks about team permissions for security review.
+RPL-0082,ACC-11032,Interested,0.97,Trials team tools and asks for a comparison.
+RPL-0083,ACC-10870,interested but later,0.93,Says they may revisit when it becomes a priority.
+RPL-0084,ACC-10497,interested but later,0.93,Says they may revisit when it becomes a priority.
+RPL-0085,ACC-10589,interested but later,0.76,Likes the product but is staying on free for now.
+RPL-0086,ACC-10357,Not interested,0.99,Requests removal from outreach.
+RPL-0087,ACC-10880,Out Of Office/Auto Reply,0.99,Out-of-office message promises a later reply.
+RPL-0088,ACC-10462,Interested,0.96,Asks which paid plan has needed security features.
+RPL-0089,ACC-10888,Interested,0.96,Asks which paid plan has needed security features.
+RPL-0090,ACC-10972,Interested but wrong person,0.94,Redirects team purchasing to the ops manager.
+RPL-0091,ACC-10918,Interested,0.94,Asks about team permissions for security review.
+RPL-0092,ACC-10710,Not interested,0.99,Already committed to another tool.
+RPL-0093,ACC-11150,Out Of Office/Auto Reply,0.99,Leave notice promises a later response.
+RPL-0094,ACC-10726,interested but later,0.96,Suggests revisiting after the planning cycle.
+RPL-0095,ACC-10802,Interested,0.97,Says integrations are a deciding factor.
+RPL-0096,ACC-10027,Interested,0.90,Asks about a data-residency requirement.
+RPL-0097,ACC-10508,Interested,0.98,Actively compares Notion with another tool.
+RPL-0098,ACC-10492,Out Of Office/Auto Reply,0.91,Temporarily unavailable and promises a reply.
+RPL-0099,ACC-11145,Interested but wrong person,0.95,Forwards the inquiry to the tooling decision-maker.
+RPL-0100,ACC-10286,Interested but wrong person,0.99,Identifies the IT lead as the buyer.
+RPL-0101,ACC-10513,Interested,0.90,Asks about a data-residency requirement.
+RPL-0102,ACC-11119,Not interested,0.99,Explicitly declines interest.
+RPL-0103,ACC-10325,interested but later,0.76,Likes the product but is staying on free for now.
+RPL-0104,ACC-10047,interested but later,0.76,Likes the product but is staying on free for now.
+RPL-0105,ACC-10817,Not interested,0.99,Already committed to another tool.
+RPL-0106,ACC-10680,Interested,0.94,Asks about migration from an existing tool.
+RPL-0107,ACC-11079,interested but later,0.97,Defers a discussion until after the reorganization.
+RPL-0108,ACC-10751,interested but later,0.96,Suggests revisiting after the planning cycle.
+RPL-0109,ACC-10152,Out Of Office/Auto Reply,0.99,Out-of-office message promises a later reply.
+RPL-0110,ACC-10659,interested but later,0.84,Defers a paid plan until a later quarter.
+RPL-0111,ACC-10759,Interested,0.97,Says integrations are a deciding factor.
+RPL-0112,ACC-10646,Not interested,0.99,Rules out paying and asks for no follow-up.
+RPL-0113,ACC-10842,interested but later,0.97,Defers a discussion until after the reorganization.
+RPL-0114,ACC-10635,Not interested,0.99,Explicitly declines interest.
+RPL-0115,ACC-10223,Not interested,0.99,Requests removal from outreach.
+RPL-0116,ACC-10198,Out Of Office/Auto Reply,0.99,Automated notice says the mailbox is unmonitored.
+RPL-0117,ACC-10110,Interested,0.90,Asks about a data-residency requirement.
+RPL-0118,ACC-11056,interested but later,0.96,Suggests revisiting after the planning cycle.
+RPL-0119,ACC-11105,Interested,0.98,Actively compares Notion with another tool.
+RPL-0120,ACC-10378,Out Of Office/Auto Reply,0.99,Leave notice promises a later response.
+RPL-0121,ACC-10486,Interested but wrong person,0.99,Redirects the purchase decision to procurement.
+RPL-0122,ACC-10053,Not interested,0.99,Explicitly declines interest.
+RPL-0123,ACC-10394,interested but later,0.99,Interested but asks to revisit after the budget freeze.
+RPL-0124,ACC-10759,Not interested,0.99,Chose another tool and declines follow-up.
+RPL-0125,ACC-10287,Interested but wrong person,0.99,Redirects the purchase decision to procurement.
+RPL-0126,ACC-10413,interested but later,0.93,Says they may revisit when it becomes a priority.
+RPL-0127,ACC-10381,Interested,0.90,Asks about a data-residency requirement.
+RPL-0128,ACC-10374,Not interested,0.99,Already committed to another tool.
+RPL-0129,ACC-10529,Interested but wrong person,0.99,Says the office manager makes the decision.
+RPL-0130,ACC-10078,Interested,0.97,Trials team tools and asks for a comparison.
+RPL-0131,ACC-10949,interested but later,0.76,Likes the product but is staying on free for now.
+RPL-0132,ACC-10620,interested but later,0.99,Interested but asks to revisit after the budget freeze.
+RPL-0133,ACC-10002,Interested,0.94,Asks about team permissions for security review.
+RPL-0134,ACC-10395,Not interested,0.99,Requests removal from outreach.
+RPL-0135,ACC-11160,interested but later,0.93,Says they may revisit when it becomes a priority.
+RPL-0136,ACC-11116,Interested,0.98,Actively compares Notion with another tool.
+RPL-0137,ACC-10058,Interested,0.94,Asks about team permissions for security review.
+RPL-0138,ACC-11097,interested but later,0.84,Defers a paid plan until a later quarter.
+RPL-0139,ACC-10791,interested but later,0.96,Suggests revisiting after the planning cycle.
+RPL-0140,ACC-11105,Interested but wrong person,0.94,Redirects team purchasing to the ops manager.
+RPL-0141,ACC-10332,Not interested,0.99,Already committed to another tool.
+RPL-0142,ACC-10922,interested but later,0.93,Says they may revisit when it becomes a priority.
+RPL-0143,ACC-10709,interested but later,0.93,Says they may revisit when it becomes a priority.
+RPL-0144,ACC-11053,Interested,0.90,Asks about a data-residency requirement.
+RPL-0145,ACC-10493,Interested,0.97,Trials team tools and asks for a comparison.
+RPL-0146,ACC-10092,interested but later,0.84,Defers a paid plan until a later quarter.
+RPL-0147,ACC-10164,Not interested,0.99,Explicitly declines interest.
+RPL-0148,ACC-11079,interested but later,0.93,Says they may revisit when it becomes a priority.
+RPL-0149,ACC-11057,interested but later,0.93,Says they may revisit when it becomes a priority.
+RPL-0150,ACC-10007,Interested,0.90,Asks about a data-residency requirement.
+RPL-0151,ACC-10879,Ready to Buy,0.89,Requests a specific paid-plan quote and billing term.
+RPL-0152,ACC-10811,interested but later,0.84,Defers a paid plan until a later quarter.
+RPL-0153,ACC-11105,Interested,0.97,Trials team tools and asks for a comparison.
+RPL-0154,ACC-10850,Interested but wrong person,0.99,Identifies the IT lead as the buyer.
+RPL-0155,ACC-10773,interested but later,0.84,Defers a paid plan until a later quarter.
+RPL-0156,ACC-10774,Interested,0.98,Actively compares Notion with another tool.
+RPL-0157,ACC-11155,interested but later,0.93,Says they may revisit when it becomes a priority.
+RPL-0158,ACC-10432,Interested but wrong person,0.99,Says the office manager makes the decision.
+RPL-0159,ACC-10670,interested but later,0.93,Says they may revisit when it becomes a priority.
+RPL-0160,ACC-10273,Interested,0.97,Says integrations are a deciding factor.
+RPL-0161,ACC-10689,Interested but wrong person,0.95,Forwards the inquiry to the tooling decision-maker.
+RPL-0162,ACC-10340,interested but later,0.76,Likes the product but is staying on free for now.
+RPL-0163,ACC-11099,Not interested,0.99,Explicitly declines interest.
+RPL-0164,ACC-10146,Interested,0.97,Trials team tools and asks for a comparison.
+RPL-0165,ACC-10558,Not interested,0.99,Requests removal from outreach.
+RPL-0166,ACC-10280,Interested but wrong person,0.99,Says the office manager makes the decision.
+RPL-0167,ACC-10113,Interested,0.97,Trials team tools and asks for a comparison.
+RPL-0168,ACC-10642,Out Of Office/Auto Reply,0.91,Temporarily unavailable and promises a reply.
+RPL-0169,ACC-10081,interested but later,0.99,Interested but asks to revisit after the budget freeze.
+RPL-0170,ACC-10739,Interested,0.97,Says integrations are a deciding factor.
+RPL-0171,ACC-11134,Not interested,0.99,Requests removal from outreach.
+RPL-0172,ACC-10506,interested but later,0.84,Defers a paid plan until a later quarter.
+RPL-0173,ACC-10408,interested but later,0.97,Defers a discussion until after the reorganization.
+RPL-0174,ACC-10577,Ready to Buy,0.94,Asks how to upgrade the whole team.
+RPL-0175,ACC-10290,Interested,0.96,Asks which paid plan has needed security features.
+RPL-0176,ACC-10361,Interested,0.86,Compares pricing while evaluating alternatives.
+RPL-0177,ACC-10226,Interested but wrong person,0.95,Forwards the inquiry to the tooling decision-maker.
+RPL-0178,ACC-10221,interested but later,0.99,Interested but asks to revisit after the budget freeze.
+RPL-0179,ACC-10292,Interested,0.86,Compares pricing while evaluating alternatives.
+RPL-0180,ACC-10822,interested but later,0.97,Defers a discussion until after the reorganization.
+RPL-0181,ACC-10669,Out Of Office/Auto Reply,0.99,Leave notice promises a later response.
+RPL-0182,ACC-10905,interested but later,0.99,Interested but asks to revisit after the budget freeze.
+RPL-0183,ACC-10488,Interested but wrong person,0.99,Redirects the purchase decision to procurement.
+RPL-0184,ACC-10772,Ready to Buy,0.94,Asks how to upgrade the whole team.
+RPL-0185,ACC-10741,Not interested,0.99,Requests removal from outreach.
+RPL-0186,ACC-10559,Interested but wrong person,0.94,Redirects team purchasing to the ops manager.
+RPL-0187,ACC-10989,interested but later,0.96,Suggests revisiting after the planning cycle.
+RPL-0188,ACC-10384,Out Of Office/Auto Reply,0.91,Temporarily unavailable and promises a reply.
+RPL-0189,ACC-10298,Interested,0.97,Says integrations are a deciding factor.
+RPL-0190,ACC-10619,Ready to Buy,0.99,Requests an order form and gives a start date.
+RPL-0191,ACC-10674,Ready to Buy,0.89,Finance requests a seat quote by a deadline.
+RPL-0192,ACC-10117,Out Of Office/Auto Reply,0.99,Leave notice promises a later response.
+RPL-0193,ACC-10324,Interested,0.94,Asks about team permissions for security review.
+RPL-0194,ACC-10798,Interested,0.94,Asks about team permissions for security review.
+RPL-0195,ACC-10018,Interested,0.94,Asks about team permissions for security review.
+RPL-0196,ACC-10639,interested but later,0.76,Likes the product but is staying on free for now.
+RPL-0197,ACC-10839,Interested but wrong person,0.99,Redirects the purchase decision to procurement.
+RPL-0198,ACC-10785,Interested but wrong person,0.99,Says the office manager makes the decision.
+RPL-0199,ACC-10503,Interested but wrong person,0.95,Forwards the inquiry to the tooling decision-maker.
+RPL-0200,ACC-10204,interested but later,0.96,Suggests revisiting after the planning cycle.
+RPL-0201,ACC-10019,Interested,0.96,Asks which paid plan has needed security features.
+RPL-0202,ACC-10851,Interested but wrong person,0.94,Redirects team purchasing to the ops manager.
+RPL-0203,ACC-10280,Interested,0.90,Asks about a data-residency requirement.
+RPL-0204,ACC-10298,Not interested,0.99,Requests removal from outreach.
+RPL-0205,ACC-10202,interested but later,0.99,Interested but asks to revisit after the budget freeze.
+RPL-0206,ACC-11154,Interested,0.90,Asks about a data-residency requirement.
+RPL-0207,ACC-10093,Interested but wrong person,0.94,Redirects team purchasing to the ops manager.
+RPL-0208,ACC-10541,Interested,0.94,Asks about migration from an existing tool.
+RPL-0209,ACC-11156,Not interested,0.99,Requests removal from outreach.
+RPL-0210,ACC-10362,Interested but wrong person,0.99,Says the office manager makes the decision.
+RPL-0211,ACC-10695,Interested but wrong person,0.99,Redirects the purchase decision to procurement.
+RPL-0212,ACC-10169,interested but later,0.96,Suggests revisiting after the planning cycle.
+RPL-0213,ACC-10830,Interested,0.94,Asks about team permissions for security review.
+RPL-0214,ACC-10209,Not interested,0.99,Requests removal from outreach.
+RPL-0215,ACC-10472,No team buyers (school),0.95,Classmates seek individual student pricing.
+RPL-0216,ACC-10713,Out Of Office/Auto Reply,0.99,Leave notice promises a later response.
+RPL-0217,ACC-10734,Interested but wrong person,0.94,Redirects team purchasing to the ops manager.
+RPL-0218,ACC-10603,Not interested,0.99,Requests removal from outreach.
+RPL-0219,ACC-10380,Interested but wrong person,0.99,Identifies the IT lead as the buyer.
+RPL-0220,ACC-10615,Interested,0.94,Asks about team permissions for security review.
+RPL-0221,ACC-10928,Not interested,0.99,Already committed to another tool.
+RPL-0222,ACC-10763,Out Of Office/Auto Reply,0.91,Temporarily unavailable and promises a reply.
+RPL-0223,ACC-11063,Not interested,0.99,Requests removal from outreach.
+RPL-0224,ACC-10495,Interested,0.86,Compares pricing while evaluating alternatives.
+RPL-0225,ACC-11004,Not interested,0.99,Explicitly declines interest.
+RPL-0226,ACC-10322,Not interested,0.99,Rules out paying and asks for no follow-up.
+RPL-0227,ACC-10342,Out Of Office/Auto Reply,0.99,Automated notice says the mailbox is unmonitored.
+RPL-0228,ACC-10694,interested but later,0.99,Interested but asks to revisit after the budget freeze.
+RPL-0229,ACC-10379,interested but later,0.84,Defers a paid plan until a later quarter.
+RPL-0230,ACC-10377,Not interested,0.99,Explicitly declines interest.
+RPL-0231,ACC-11126,Not interested,0.99,Chose another tool and declines follow-up.
+RPL-0232,ACC-10046,Not interested,0.99,Explicitly declines interest.
+RPL-0233,ACC-10523,Ready to Buy,0.89,Finance requests a seat quote by a deadline.
+RPL-0234,ACC-10324,interested but later,0.76,Likes the product but is staying on free for now.
+RPL-0235,ACC-10871,Not interested,0.99,Requests removal from outreach.
+RPL-0236,ACC-10835,interested but later,0.84,Defers a paid plan until a later quarter.
+RPL-0237,ACC-10531,Interested but wrong person,0.95,Forwards the inquiry to the tooling decision-maker.
+RPL-0238,ACC-10458,interested but later,0.84,Defers a paid plan until a later quarter.
+RPL-0239,ACC-10406,Not interested,0.99,Requests removal from outreach.
+RPL-0240,ACC-10576,Not interested,0.99,Requests removal from outreach.
+RPL-0241,ACC-10329,Not interested,0.99,Chose another tool and declines follow-up.
+RPL-0242,ACC-10551,interested but later,0.99,Interested but asks to revisit after the budget freeze.
+RPL-0243,ACC-11036,Interested,0.94,Asks about team permissions for security review.
+RPL-0244,ACC-11079,Ready to Buy,0.99,Requests an order form and gives a start date.
+RPL-0245,ACC-11188,Out Of Office/Auto Reply,0.99,Automated notice says the mailbox is unmonitored.
+RPL-0246,ACC-10111,interested but later,0.97,Defers a discussion until after the reorganization.
+RPL-0247,ACC-10191,Interested,0.86,Compares pricing while evaluating alternatives.
+RPL-0248,ACC-10740,Not interested,0.99,Explicitly declines interest.
+RPL-0249,ACC-10646,Not interested,0.99,Chose another tool and declines follow-up.
+RPL-0250,ACC-10884,Not interested,0.99,Chose another tool and declines follow-up.
+RPL-0251,ACC-10050,interested but later,0.76,Likes the product but is staying on free for now.
+RPL-0252,ACC-10849,interested but later,0.99,Interested but asks to revisit after the budget freeze.
+RPL-0253,ACC-10211,Interested,0.97,Trials team tools and asks for a comparison.
+RPL-0254,ACC-10315,No team buyers (school),0.96,Asks for student Plus access for a club.
+RPL-0255,ACC-11000,Interested,0.97,Says integrations are a deciding factor.
+RPL-0256,ACC-10740,Out Of Office/Auto Reply,0.91,Temporarily unavailable and promises a reply.
+RPL-0257,ACC-10900,Ready to Buy,0.99,Requests an order form and gives a start date.
+RPL-0258,ACC-10239,Ready to Buy,0.99,Requests an order form and gives a start date.
+RPL-0259,ACC-10474,Not interested,0.99,Requests removal from outreach.
+RPL-0260,ACC-10529,interested but later,0.96,Suggests revisiting after the planning cycle.
+RPL-0261,ACC-10396,Interested,0.96,Asks which paid plan has needed security features.
+RPL-0262,ACC-11034,Interested,0.86,Compares pricing while evaluating alternatives.
+RPL-0263,ACC-10813,Not interested,0.99,Explicitly declines interest.
+RPL-0264,ACC-10626,interested but later,0.84,Defers a paid plan until a later quarter.
+RPL-0265,ACC-10226,Interested but wrong person,0.94,Redirects team purchasing to the ops manager.
+RPL-0266,ACC-10530,interested but later,0.99,Interested but asks to revisit after the budget freeze.
+RPL-0267,ACC-10594,Interested but wrong person,0.99,Redirects the purchase decision to procurement.
+RPL-0268,ACC-10952,Interested but wrong person,0.94,Redirects team purchasing to the ops manager.
+RPL-0269,ACC-10017,Interested but wrong person,0.99,Identifies the IT lead as the buyer.
+RPL-0270,ACC-10128,Interested but wrong person,0.94,Redirects team purchasing to the ops manager.
+RPL-0271,ACC-10993,Not interested,0.99,Requests removal from outreach.
+RPL-0272,ACC-10932,interested but later,0.84,Defers a paid plan until a later quarter.
+RPL-0273,ACC-10624,Not interested,0.99,Requests removal from outreach.
+RPL-0274,ACC-10779,Interested but wrong person,0.99,Says the office manager makes the decision.
+RPL-0275,ACC-11159,Interested,0.96,Asks which paid plan has needed security features.
+RPL-0276,ACC-11005,Interested,0.96,Asks which paid plan has needed security features.
+RPL-0277,ACC-10731,Ready to Buy,0.94,Asks how to upgrade the whole team.
+RPL-0278,ACC-10373,Ready to Buy,0.99,States readiness to move and requests a contract.
+RPL-0279,ACC-10825,Interested,0.98,Actively compares Notion with another tool.
+RPL-0280,ACC-10020,Not interested,0.99,Explicitly declines interest.
+RPL-0281,ACC-10335,Ready to Buy,0.99,States readiness to move and requests a contract.
+RPL-0282,ACC-10292,interested but later,0.97,Defers a discussion until after the reorganization.
+RPL-0283,ACC-10654,Not interested,0.99,Requests removal from outreach.
+RPL-0284,ACC-10200,Interested,0.98,Actively compares Notion with another tool.
+RPL-0285,ACC-11153,interested but later,0.93,Says they may revisit when it becomes a priority.
+RPL-0286,ACC-10511,Not interested,0.99,Rules out paying and asks for no follow-up.
+RPL-0287,ACC-10862,Interested,0.97,Says integrations are a deciding factor.
+RPL-0288,ACC-10570,Interested,0.94,Asks about migration from an existing tool.
+RPL-0289,ACC-10467,interested but later,0.99,Interested but asks to revisit after the budget freeze.
+RPL-0290,ACC-10238,Not interested,0.99,Chose another tool and declines follow-up.
+RPL-0291,ACC-10335,Not interested,0.99,Requests removal from outreach.
+RPL-0292,ACC-10539,Interested,0.97,Says integrations are a deciding factor.
+RPL-0293,ACC-10582,Not interested,0.99,Requests removal from outreach.
+RPL-0294,ACC-10857,interested but later,0.99,Interested but asks to revisit after the budget freeze.
+RPL-0295,ACC-10510,Out Of Office/Auto Reply,0.99,Leave notice promises a later response.
+RPL-0296,ACC-10986,Interested,0.90,Asks about a data-residency requirement.
+RPL-0297,ACC-10625,interested but later,0.93,Says they may revisit when it becomes a priority.
+RPL-0298,ACC-11075,Not interested,0.99,Chose another tool and declines follow-up.
+RPL-0299,ACC-10984,Not interested,0.99,Chose another tool and declines follow-up.
+RPL-0300,ACC-11113,Interested,0.98,Actively compares Notion with another tool.
+RPL-0301,ACC-10002,Interested,0.94,Asks about migration from an existing tool.
+RPL-0302,ACC-10123,Interested,0.97,Trials team tools and asks for a comparison.
+RPL-0303,ACC-10861,Interested,0.98,Actively compares Notion with another tool.
+RPL-0304,ACC-10752,No team buyers (school),0.98,"Asks about personal student use, not a team purchase."
+RPL-0305,ACC-11091,Not interested,0.99,Chose another tool and declines follow-up.
+RPL-0306,ACC-10449,Not interested,0.99,Requests removal from outreach.
+RPL-0307,ACC-10882,Ready to Buy,0.99,States readiness to move and requests a contract.
+RPL-0308,ACC-11182,Not interested,0.99,Explicitly declines interest.
+RPL-0309,ACC-10959,Out Of Office/Auto Reply,0.91,Temporarily unavailable and promises a reply.
+RPL-0310,ACC-10041,Interested,0.97,Says integrations are a deciding factor.
+RPL-0311,ACC-10779,Not interested,0.99,Explicitly declines interest.
+RPL-0312,ACC-10444,interested but later,0.97,Defers a discussion until after the reorganization.
+RPL-0313,ACC-10007,Interested,0.97,Trials team tools and asks for a comparison.
+RPL-0314,ACC-11051,Out Of Office/Auto Reply,0.99,Automated notice says the mailbox is unmonitored.
+RPL-0315,ACC-10224,Not interested,0.99,Chose another tool and declines follow-up.
+RPL-0316,ACC-10019,Not interested,0.99,Rules out paying and asks for no follow-up.
+RPL-0317,ACC-10865,Interested,0.96,Asks which paid plan has needed security features.
+RPL-0318,ACC-10301,interested but later,0.97,Defers a discussion until after the reorganization.
+RPL-0319,ACC-10727,Not interested,0.99,Requests removal from outreach.
+RPL-0320,ACC-10327,interested but later,0.99,Interested but asks to revisit after the budget freeze.
+RPL-0321,ACC-10592,interested but later,0.84,Defers a paid plan until a later quarter.
+RPL-0322,ACC-10223,interested but later,0.76,Likes the product but is staying on free for now.
+RPL-0323,ACC-10155,Not interested,0.99,Explicitly declines interest.
+RPL-0324,ACC-10852,interested but later,0.97,Defers a discussion until after the reorganization.
+RPL-0325,ACC-11073,Interested,0.96,Asks which paid plan has needed security features.
+RPL-0326,ACC-10755,Interested,0.97,Says integrations are a deciding factor.
+RPL-0327,ACC-10125,Not interested,0.99,Requests removal from outreach.
+RPL-0328,ACC-10486,Out Of Office/Auto Reply,0.91,Temporarily unavailable and promises a reply.
+RPL-0329,ACC-10972,No team buyers (school),0.96,Asks for student Plus access for a club.
+RPL-0330,ACC-10296,Not interested,0.99,Rules out paying and asks for no follow-up.
+RPL-0331,ACC-10382,Out Of Office/Auto Reply,0.99,Automated notice says the mailbox is unmonitored.
+RPL-0332,ACC-10911,Ready to Buy,0.99,Requests an order form and gives a start date.
+RPL-0333,ACC-10192,Interested,0.97,Trials team tools and asks for a comparison.
+RPL-0334,ACC-10582,Interested,0.97,Says integrations are a deciding factor.
+RPL-0335,ACC-10099,Interested,0.90,Asks about a data-residency requirement.
+RPL-0336,ACC-10321,interested but later,0.93,Says they may revisit when it becomes a priority.
+RPL-0337,ACC-10765,Interested but wrong person,0.99,Says the office manager makes the decision.
+RPL-0338,ACC-10971,Out Of Office/Auto Reply,0.99,Out-of-office message promises a later reply.
+RPL-0339,ACC-10434,Interested,0.94,Asks about team permissions for security review.
+RPL-0340,ACC-11183,Not interested,0.99,Explicitly declines interest.
+RPL-0341,ACC-10528,interested but later,0.96,Suggests revisiting after the planning cycle.
+RPL-0342,ACC-10382,interested but later,0.93,Says they may revisit when it becomes a priority.
+RPL-0343,ACC-10003,Interested,0.90,Asks about a data-residency requirement.
+RPL-0344,ACC-10058,interested but later,0.96,Suggests revisiting after the planning cycle.
+RPL-0345,ACC-10253,Ready to Buy,0.89,Requests a specific paid-plan quote and billing term.
+RPL-0346,ACC-10695,interested but later,0.84,Defers a paid plan until a later quarter.
+RPL-0347,ACC-10497,interested but later,0.96,Suggests revisiting after the planning cycle.
+RPL-0348,ACC-11190,Not interested,0.99,Rules out paying and asks for no follow-up.
+RPL-0349,ACC-10888,Interested,0.94,Asks about migration from an existing tool.
+RPL-0350,ACC-11118,interested but later,0.99,Interested but asks to revisit after the budget freeze.
+RPL-0351,ACC-10620,Interested but wrong person,0.95,Forwards the inquiry to the tooling decision-maker.
+RPL-0352,ACC-10121,Interested but wrong person,0.99,Redirects the purchase decision to procurement.
+RPL-0353,ACC-10345,Not interested,0.99,Explicitly declines interest.
+RPL-0354,ACC-10951,Interested,0.96,Asks which paid plan has needed security features.
+RPL-0355,ACC-10413,interested but later,0.93,Says they may revisit when it becomes a priority.
+RPL-0356,ACC-10461,Ready to Buy,0.99,States readiness to move and requests a contract.
+RPL-0357,ACC-10882,Interested but wrong person,0.95,Forwards the inquiry to the tooling decision-maker.
+RPL-0358,ACC-10036,Interested,0.97,Trials team tools and asks for a comparison.
+RPL-0359,ACC-10961,interested but later,0.99,Interested but asks to revisit after the budget freeze.
+RPL-0360,ACC-10506,Not interested,0.99,Rules out paying and asks for no follow-up.
+RPL-0361,ACC-11120,Interested,0.98,Actively compares Notion with another tool.
+RPL-0362,ACC-10952,Interested,0.94,Asks about migration from an existing tool.
+RPL-0363,ACC-10535,interested but later,0.93,Says they may revisit when it becomes a priority.
+RPL-0364,ACC-11145,Not interested,0.99,Rules out paying and asks for no follow-up.
+RPL-0365,ACC-10454,Not interested,0.99,Requests removal from outreach.
+RPL-0366,ACC-11112,Interested,0.94,Asks about migration from an existing tool.
+RPL-0367,ACC-10204,No team buyers (school),0.98,"Asks about personal student use, not a team purchase."
+RPL-0368,ACC-10089,Not interested,0.99,Requests removal from outreach.
+RPL-0369,ACC-10448,Not interested,0.99,Already committed to another tool.
+RPL-0370,ACC-10689,Interested but wrong person,0.95,Forwards the inquiry to the tooling decision-maker.
+RPL-0371,ACC-10047,Interested but wrong person,0.95,Forwards the inquiry to the tooling decision-maker.
+RPL-0372,ACC-10975,No team buyers (school),0.98,"Asks about personal student use, not a team purchase."
+RPL-0373,ACC-10461,Interested,0.94,Asks about migration from an existing tool.
+RPL-0374,ACC-10457,Out Of Office/Auto Reply,0.91,Temporarily unavailable and promises a reply.
+RPL-0375,ACC-10591,interested but later,0.99,Interested but asks to revisit after the budget freeze.
+RPL-0376,ACC-10353,Interested,0.94,Asks about migration from an existing tool.
+RPL-0377,ACC-10969,Interested,0.94,Asks about team permissions for security review.
+RPL-0378,ACC-10827,interested but later,0.84,Defers a paid plan until a later quarter.
+RPL-0379,ACC-10134,Ready to Buy,0.99,Requests an order form and gives a start date.
+RPL-0380,ACC-10500,No team buyers (school),0.98,"Asks about personal student use, not a team purchase."
+RPL-0381,ACC-11034,Interested,0.97,Says integrations are a deciding factor.
+RPL-0382,ACC-10998,interested but later,0.93,Says they may revisit when it becomes a priority.
+RPL-0383,ACC-10822,Interested,0.94,Asks about team permissions for security review.
+RPL-0384,ACC-10521,interested but later,0.76,Likes the product but is staying on free for now.
+RPL-0385,ACC-10664,Not interested,0.99,Explicitly declines interest.
+RPL-0386,ACC-10297,Interested,0.97,Trials team tools and asks for a comparison.
+RPL-0387,ACC-10981,Not interested,0.99,Requests removal from outreach.
+RPL-0388,ACC-10170,interested but later,0.97,Defers a discussion until after the reorganization.
+RPL-0389,ACC-10751,Out Of Office/Auto Reply,0.91,Temporarily unavailable and promises a reply.
+RPL-0390,ACC-11183,Not interested,0.99,Explicitly declines interest.
+RPL-0391,ACC-10431,interested but later,0.97,Defers a discussion until after the reorganization.
+RPL-0392,ACC-10181,Not interested,0.99,Chose another tool and declines follow-up.
+RPL-0393,ACC-10739,Ready to Buy,0.99,States readiness to move and requests a contract.
+RPL-0394,ACC-11189,Not interested,0.99,Rules out paying and asks for no follow-up.
+RPL-0395,ACC-10117,interested but later,0.76,Likes the product but is staying on free for now.
+RPL-0396,ACC-10435,Interested,0.97,Trials team tools and asks for a comparison.
+RPL-0397,ACC-10953,Interested,0.90,Asks about a data-residency requirement.
+RPL-0398,ACC-11097,interested but later,0.97,Defers a discussion until after the reorganization.
+RPL-0399,ACC-10773,Not interested,0.99,Requests removal from outreach.
+RPL-0400,ACC-11038,Ready to Buy,0.94,Asks how to upgrade the whole team.
+RPL-0401,ACC-10307,Out Of Office/Auto Reply,0.99,Out-of-office message promises a later reply.
+RPL-0402,ACC-10293,Interested,0.97,Trials team tools and asks for a comparison.
+RPL-0403,ACC-10781,Not interested,0.99,Requests removal from outreach.
+RPL-0404,ACC-10733,Not interested,0.99,Chose another tool and declines follow-up.
+RPL-0405,ACC-10795,Out Of Office/Auto Reply,0.99,Out-of-office message promises a later reply.
+RPL-0406,ACC-11099,interested but later,0.84,Defers a paid plan until a later quarter.
+RPL-0407,ACC-10127,Out Of Office/Auto Reply,0.99,Out-of-office message promises a later reply.
+RPL-0408,ACC-10600,Interested,0.97,Trials team tools and asks for a comparison.
+RPL-0409,ACC-10369,Not interested,0.99,Requests removal from outreach.
+RPL-0410,ACC-10463,Interested but wrong person,0.99,Redirects the purchase decision to procurement.
+RPL-0411,ACC-11162,Out Of Office/Auto Reply,0.99,Automated notice says the mailbox is unmonitored.
+RPL-0412,ACC-10433,Interested,0.97,Says integrations are a deciding factor.
+RPL-0413,ACC-10910,Interested but wrong person,0.99,Redirects the purchase decision to procurement.
+RPL-0414,ACC-10354,Interested,0.97,Trials team tools and asks for a comparison.
+RPL-0415,ACC-10535,No team buyers (school),0.96,Asks for per-student pricing for a study group.
+RPL-0416,ACC-10559,Ready to Buy,0.89,Requests a specific paid-plan quote and billing term.
+RPL-0417,ACC-10401,Not interested,0.99,Explicitly declines interest.
+RPL-0418,ACC-10052,Interested,0.94,Asks about migration from an existing tool.
+RPL-0419,ACC-10859,interested but later,0.76,Likes the product but is staying on free for now.
+RPL-0420,ACC-10411,Interested but wrong person,0.99,Redirects the purchase decision to procurement.
+RPL-0421,ACC-10199,Out Of Office/Auto Reply,0.91,Temporarily unavailable and promises a reply.
+RPL-0422,ACC-10467,Not interested,0.99,Explicitly declines interest.
+RPL-0423,ACC-10104,Interested,0.94,Asks about migration from an existing tool.
+RPL-0424,ACC-10630,Out Of Office/Auto Reply,0.99,Out-of-office message promises a later reply.
+RPL-0425,ACC-10740,Interested,0.94,Asks about migration from an existing tool.
+RPL-0426,ACC-10949,Interested but wrong person,0.94,Redirects team purchasing to the ops manager.
+RPL-0427,ACC-10240,Not interested,0.99,Already committed to another tool.
+RPL-0428,ACC-10530,Interested,0.97,Trials team tools and asks for a comparison.
+RPL-0429,ACC-10738,interested but later,0.93,Says they may revisit when it becomes a priority.
+RPL-0430,ACC-11035,Interested,0.98,Actively compares Notion with another tool.
+RPL-0431,ACC-11145,Interested but wrong person,0.99,Says the office manager makes the decision.
+RPL-0432,ACC-10835,Interested,0.94,Asks about migration from an existing tool.
+RPL-0433,ACC-10956,Out Of Office/Auto Reply,0.91,Temporarily unavailable and promises a reply.
+RPL-0434,ACC-10434,Ready to Buy,0.89,Finance requests a seat quote by a deadline.
+RPL-0435,ACC-10957,Not interested,0.99,Rules out paying and asks for no follow-up.
+RPL-0436,ACC-10220,Not interested,0.99,Explicitly declines interest.
+RPL-0437,ACC-10325,Interested,0.98,Actively compares Notion with another tool.
+RPL-0438,ACC-10153,Ready to Buy,0.89,Finance requests a seat quote by a deadline.
+RPL-0439,ACC-10402,Out Of Office/Auto Reply,0.91,Temporarily unavailable and promises a reply.
+RPL-0440,ACC-10954,Not interested,0.99,Rules out paying and asks for no follow-up.
+RPL-0441,ACC-10968,Interested but wrong person,0.99,Redirects the purchase decision to procurement.
+RPL-0442,ACC-11132,Interested,0.98,Actively compares Notion with another tool.
+RPL-0443,ACC-10764,Not interested,0.99,Explicitly declines interest.
+RPL-0444,ACC-10284,interested but later,0.96,Suggests revisiting after the planning cycle.
+RPL-0445,ACC-10858,Not interested,0.99,Chose another tool and declines follow-up.
+RPL-0446,ACC-10281,Not interested,0.99,Explicitly declines interest.
+RPL-0447,ACC-10397,Interested but wrong person,0.99,Says the office manager makes the decision.
+RPL-0448,ACC-10180,Ready to Buy,0.94,Asks how to upgrade the whole team.
+RPL-0449,ACC-11043,Interested,0.97,Says integrations are a deciding factor.
+RPL-0450,ACC-10943,Not interested,0.99,Requests removal from outreach.
+RPL-0451,ACC-10201,Interested but wrong person,0.99,Says the office manager makes the decision.
+RPL-0452,ACC-11043,Interested,0.90,Asks about a data-residency requirement.
+RPL-0453,ACC-10059,interested but later,0.97,Defers a discussion until after the reorganization.
+RPL-0454,ACC-10954,interested but later,0.76,Likes the product but is staying on free for now.
+RPL-0455,ACC-10631,No team buyers (school),0.95,Classmates seek individual student pricing.
+RPL-0456,ACC-10218,Interested but wrong person,0.99,Identifies the IT lead as the buyer.
+RPL-0457,ACC-11046,interested but later,0.96,Suggests revisiting after the planning cycle.
+RPL-0458,ACC-11047,Interested,0.96,Asks which paid plan has needed security features.
+RPL-0459,ACC-10841,interested but later,0.76,Likes the product but is staying on free for now.
+RPL-0460,ACC-11043,interested but later,0.84,Defers a paid plan until a later quarter.
+RPL-0461,ACC-10522,interested but later,0.97,Defers a discussion until after the reorganization.
+RPL-0462,ACC-10235,Interested,0.94,Asks about team permissions for security review.
+RPL-0463,ACC-11126,interested but later,0.84,Defers a paid plan until a later quarter.
+RPL-0464,ACC-10974,Ready to Buy,0.94,Asks how to upgrade the whole team.
+RPL-0465,ACC-10965,Not interested,0.99,Requests removal from outreach.
+RPL-0466,ACC-11154,Interested,0.90,Asks about a data-residency requirement.
+RPL-0467,ACC-10091,No team buyers (school),0.98,"Asks about personal student use, not a team purchase."
+RPL-0468,ACC-10561,Interested,0.86,Compares pricing while evaluating alternatives.
+RPL-0469,ACC-11052,interested but later,0.84,Defers a paid plan until a later quarter.
+RPL-0470,ACC-10619,Not interested,0.99,Rules out paying and asks for no follow-up.
+RPL-0471,ACC-10717,Interested but wrong person,0.99,Identifies the IT lead as the buyer.
+RPL-0472,ACC-10551,Interested but wrong person,0.94,Redirects team purchasing to the ops manager.
+RPL-0473,ACC-10362,Not interested,0.99,Rules out paying and asks for no follow-up.
+RPL-0474,ACC-10734,Out Of Office/Auto Reply,0.99,Out-of-office message promises a later reply.
+RPL-0475,ACC-11185,Interested,0.94,Asks about team permissions for security review.
+RPL-0476,ACC-10965,Out Of Office/Auto Reply,0.99,Out-of-office message promises a later reply.
+RPL-0477,ACC-10897,Not interested,0.99,Requests removal from outreach.
+RPL-0478,ACC-10335,interested but later,0.84,Defers a paid plan until a later quarter.
+RPL-0479,ACC-10799,Not interested,0.99,Rules out paying and asks for no follow-up.
+RPL-0480,ACC-10237,interested but later,0.93,Says they may revisit when it becomes a priority.
+RPL-0481,ACC-10750,interested but later,0.76,Likes the product but is staying on free for now.
+RPL-0482,ACC-10125,Not interested,0.99,Requests removal from outreach.
+RPL-0483,ACC-10798,interested but later,0.96,Suggests revisiting after the planning cycle.
+RPL-0484,ACC-10942,interested but later,0.96,Suggests revisiting after the planning cycle.
+RPL-0485,ACC-10757,Interested but wrong person,0.99,Says the office manager makes the decision.
+RPL-0486,ACC-10459,Interested,0.94,Asks about migration from an existing tool.
+RPL-0487,ACC-10230,No team buyers (school),0.96,Asks for per-student pricing for a study group.
+RPL-0488,ACC-10587,Interested,0.90,Asks about a data-residency requirement.
+RPL-0489,ACC-10216,interested but later,0.84,Defers a paid plan until a later quarter.
+RPL-0490,ACC-10354,Not interested,0.99,Requests removal from outreach.
+RPL-0491,ACC-10744,interested but later,0.97,Defers a discussion until after the reorganization.
+RPL-0492,ACC-10078,interested but later,0.84,Defers a paid plan until a later quarter.
+RPL-0493,ACC-10580,Interested but wrong person,0.99,Identifies the IT lead as the buyer.
+RPL-0494,ACC-10299,interested but later,0.84,Defers a paid plan until a later quarter.
+RPL-0495,ACC-10058,Not interested,0.99,Rules out paying and asks for no follow-up.
+RPL-0496,ACC-10263,Interested,0.98,Actively compares Notion with another tool.
+RPL-0497,ACC-10765,No team buyers (school),0.95,Classmates seek individual student pricing.
+RPL-0498,ACC-10445,Out Of Office/Auto Reply,0.99,Automated notice says the mailbox is unmonitored.
+RPL-0499,ACC-10629,Interested,0.98,Actively compares Notion with another tool.
+RPL-0500,ACC-10447,Interested,0.90,Asks about a data-residency requirement.
+RPL-0501,ACC-10896,Out Of Office/Auto Reply,0.99,Out-of-office message promises a later reply.
+RPL-0502,ACC-10342,interested but later,0.93,Says they may revisit when it becomes a priority.
+RPL-0503,ACC-10654,Interested but wrong person,0.99,Identifies the IT lead as the buyer.
+RPL-0504,ACC-10166,Interested,0.94,Asks about migration from an existing tool.
+RPL-0505,ACC-10664,Not interested,0.99,Requests removal from outreach.
+RPL-0506,ACC-10607,interested but later,0.96,Suggests revisiting after the planning cycle.
+RPL-0507,ACC-10903,Interested,0.90,Asks about a data-residency requirement.
+RPL-0508,ACC-10672,Interested,0.96,Asks which paid plan has needed security features.
+RPL-0509,ACC-10059,Interested,0.96,Asks which paid plan has needed security features.
+RPL-0510,ACC-10430,Interested,0.90,Asks about a data-residency requirement.
+RPL-0511,ACC-10557,Interested,0.97,Says integrations are a deciding factor.
+RPL-0512,ACC-10798,Not interested,0.99,Already committed to another tool.
+RPL-0513,ACC-10546,Interested but wrong person,0.95,Forwards the inquiry to the tooling decision-maker.
+RPL-0514,ACC-10010,Not interested,0.99,Chose another tool and declines follow-up.
+RPL-0515,ACC-11075,interested but later,0.96,Suggests revisiting after the planning cycle.
+RPL-0516,ACC-10584,Not interested,0.99,Chose another tool and declines follow-up.
+RPL-0517,ACC-10681,Interested but wrong person,0.99,Says the office manager makes the decision.
+RPL-0518,ACC-11181,Interested,0.86,Compares pricing while evaluating alternatives.
+RPL-0519,ACC-10902,Not interested,0.99,Requests removal from outreach.
+RPL-0520,ACC-10583,Interested but wrong person,0.99,Says the office manager makes the decision.
+RPL-0521,ACC-10283,Out Of Office/Auto Reply,0.99,Automated notice says the mailbox is unmonitored.
+RPL-0522,ACC-10641,Interested but wrong person,0.99,Redirects the purchase decision to procurement.
+RPL-0523,ACC-11119,Out Of Office/Auto Reply,0.91,Temporarily unavailable and promises a reply.
+RPL-0524,ACC-10430,interested but later,0.93,Says they may revisit when it becomes a priority.
+RPL-0525,ACC-11111,Interested,0.90,Asks about a data-residency requirement.
+RPL-0526,ACC-10756,Not interested,0.99,Requests removal from outreach.
+RPL-0527,ACC-10283,Interested but wrong person,0.94,Redirects team purchasing to the ops manager.
+RPL-0528,ACC-10584,Not interested,0.99,Explicitly declines interest.
+RPL-0529,ACC-10164,Interested,0.96,Asks which paid plan has needed security features.
+RPL-0530,ACC-10318,interested but later,0.76,Likes the product but is staying on free for now.
+RPL-0531,ACC-10060,Interested but wrong person,0.95,Forwards the inquiry to the tooling decision-maker.
+RPL-0532,ACC-10749,Out Of Office/Auto Reply,0.99,Out-of-office message promises a later reply.
+RPL-0533,ACC-10479,Interested but wrong person,0.94,Redirects team purchasing to the ops manager.
+RPL-0534,ACC-10822,interested but later,0.84,Defers a paid plan until a later quarter.
+RPL-0535,ACC-10486,interested but later,0.84,Defers a paid plan until a later quarter.
+RPL-0536,ACC-10782,Not interested,0.99,Requests removal from outreach.
+RPL-0537,ACC-11130,interested but later,0.93,Says they may revisit when it becomes a priority.
+RPL-0538,ACC-10076,Not interested,0.99,Rules out paying and asks for no follow-up.
+RPL-0539,ACC-10362,Out Of Office/Auto Reply,0.91,Temporarily unavailable and promises a reply.
+RPL-0540,ACC-10349,interested but later,0.96,Suggests revisiting after the planning cycle.
+RPL-0541,ACC-10444,interested but later,0.76,Likes the product but is staying on free for now.
+RPL-0542,ACC-10165,Not interested,0.99,Chose another tool and declines follow-up.
+RPL-0543,ACC-10419,Not interested,0.99,Already committed to another tool.
+RPL-0544,ACC-10495,Interested,0.86,Compares pricing while evaluating alternatives.
+RPL-0545,ACC-10258,Not interested,0.99,Already committed to another tool.
+RPL-0546,ACC-11002,Interested,0.94,Asks about migration from an existing tool.
+RPL-0547,ACC-10992,interested but later,0.96,Suggests revisiting after the planning cycle.
+RPL-0548,ACC-10047,Interested,0.94,Asks about team permissions for security review.
+RPL-0549,ACC-10722,interested but later,0.99,Interested but asks to revisit after the budget freeze.
+RPL-0550,ACC-10737,Not interested,0.99,Requests removal from outreach.
+RPL-0551,ACC-10270,interested but later,0.93,Says they may revisit when it becomes a priority.
+RPL-0552,ACC-10549,Interested,0.96,Asks which paid plan has needed security features.
+RPL-0553,ACC-10126,Interested,0.97,Trials team tools and asks for a comparison.
+RPL-0554,ACC-10194,Interested,0.98,Actively compares Notion with another tool.
+RPL-0555,ACC-11164,Out Of Office/Auto Reply,0.99,Automated notice says the mailbox is unmonitored.
+RPL-0556,ACC-11185,Interested,0.96,Asks which paid plan has needed security features.
+RPL-0557,ACC-10396,Interested but wrong person,0.95,Forwards the inquiry to the tooling decision-maker.
+RPL-0558,ACC-10119,Interested but wrong person,0.99,Says the office manager makes the decision.
+RPL-0559,ACC-10525,Interested,0.86,Compares pricing while evaluating alternatives.
+RPL-0560,ACC-10040,Interested,0.98,Actively compares Notion with another tool.
+RPL-0561,ACC-11118,Not interested,0.99,Requests removal from outreach.
+RPL-0562,ACC-10380,Interested,0.94,Asks about migration from an existing tool.
+RPL-0563,ACC-10225,interested but later,0.97,Defers a discussion until after the reorganization.
+RPL-0564,ACC-11001,Not interested,0.99,Rules out paying and asks for no follow-up.
+RPL-0565,ACC-10293,Interested but wrong person,0.94,Redirects team purchasing to the ops manager.
+RPL-0566,ACC-10101,Interested,0.98,Actively compares Notion with another tool.
+RPL-0567,ACC-11038,Not interested,0.99,Rules out paying and asks for no follow-up.
+RPL-0568,ACC-10469,Interested but wrong person,0.99,Identifies the IT lead as the buyer.
+RPL-0569,ACC-10930,Interested,0.94,Asks about team permissions for security review.
+RPL-0570,ACC-10943,interested but later,0.96,Suggests revisiting after the planning cycle.
+RPL-0571,ACC-10349,Not interested,0.99,Requests removal from outreach.
+RPL-0572,ACC-11061,Interested,0.94,Asks about migration from an existing tool.
+RPL-0573,ACC-10706,interested but later,0.84,Defers a paid plan until a later quarter.
+RPL-0574,ACC-10995,Interested but wrong person,0.99,Says the office manager makes the decision.
+RPL-0575,ACC-10229,Out Of Office/Auto Reply,0.99,Out-of-office message promises a later reply.
+RPL-0576,ACC-10867,Interested,0.97,Says integrations are a deciding factor.
+RPL-0577,ACC-10786,Interested,0.96,Asks which paid plan has needed security features.
+RPL-0578,ACC-10841,Interested,0.96,Asks which paid plan has needed security features.
+RPL-0579,ACC-11172,Interested but wrong person,0.99,Says the office manager makes the decision.
+RPL-0580,ACC-10843,Interested but wrong person,0.99,Redirects the purchase decision to procurement.
+RPL-0581,ACC-10905,Not interested,0.99,Chose another tool and declines follow-up.
+RPL-0582,ACC-10115,Interested but wrong person,0.95,Forwards the inquiry to the tooling decision-maker.
+RPL-0583,ACC-10745,Not interested,0.99,Rules out paying and asks for no follow-up.
+RPL-0584,ACC-10042,Interested,0.96,Asks which paid plan has needed security features.
+RPL-0585,ACC-10047,Out Of Office/Auto Reply,0.99,Automated notice says the mailbox is unmonitored.
+RPL-0586,ACC-10044,Ready to Buy,0.89,Finance requests a seat quote by a deadline.
+RPL-0587,ACC-10604,Interested but wrong person,0.94,Redirects team purchasing to the ops manager.
+RPL-0588,ACC-11036,interested but later,0.93,Says they may revisit when it becomes a priority.
+RPL-0589,ACC-11067,Interested but wrong person,0.99,Redirects the purchase decision to procurement.
+RPL-0590,ACC-10584,Interested but wrong person,0.99,Identifies the IT lead as the buyer.
+RPL-0591,ACC-10961,interested but later,0.96,Suggests revisiting after the planning cycle.
+RPL-0592,ACC-10574,interested but later,0.76,Likes the product but is staying on free for now.
+RPL-0593,ACC-10160,Interested,0.90,Asks about a data-residency requirement.
+RPL-0594,ACC-10578,Interested,0.94,Asks about migration from an existing tool.
+RPL-0595,ACC-10039,Not interested,0.99,Rules out paying and asks for no follow-up.
+RPL-0596,ACC-11105,Interested but wrong person,0.99,Redirects the purchase decision to procurement.
+RPL-0597,ACC-10118,Interested,0.86,Compares pricing while evaluating alternatives.
+RPL-0598,ACC-10493,interested but later,0.93,Says they may revisit when it becomes a priority.
+RPL-0599,ACC-10964,interested but later,0.84,Defers a paid plan until a later quarter.
+RPL-0600,ACC-10802,interested but later,0.93,Says they may revisit when it becomes a priority.
+RPL-0601,ACC-10146,Not interested,0.99,Requests removal from outreach.
+RPL-0602,ACC-10640,interested but later,0.97,Defers a discussion until after the reorganization.
+RPL-0603,ACC-10420,interested but later,0.76,Likes the product but is staying on free for now.
+RPL-0604,ACC-10937,Ready to Buy,0.99,States readiness to move and requests a contract.
+RPL-0605,ACC-10030,Interested,0.90,Asks about a data-residency requirement.
+RPL-0606,ACC-11195,Interested,0.86,Compares pricing while evaluating alternatives.
+RPL-0607,ACC-10064,Interested but wrong person,0.99,Redirects the purchase decision to procurement.
+RPL-0608,ACC-10259,Interested,0.90,Asks about a data-residency requirement.
+RPL-0609,ACC-11123,Interested,0.90,Asks about a data-residency requirement.
+RPL-0610,ACC-11027,Ready to Buy,0.94,Asks how to upgrade the whole team.
+RPL-0611,ACC-11155,Interested but wrong person,0.99,Says the office manager makes the decision.
+RPL-0612,ACC-10657,Interested but wrong person,0.94,Redirects team purchasing to the ops manager.
+RPL-0613,ACC-10771,Out Of Office/Auto Reply,0.99,Leave notice promises a later response.
+RPL-0614,ACC-11111,Not interested,0.99,Requests removal from outreach.
+RPL-0615,ACC-10261,Interested,0.94,Asks about team permissions for security review.
+RPL-0616,ACC-10392,Not interested,0.99,Explicitly declines interest.
+RPL-0617,ACC-10207,Not interested,0.99,Chose another tool and declines follow-up.
+RPL-0618,ACC-10834,Out Of Office/Auto Reply,0.99,Out-of-office message promises a later reply.
+RPL-0619,ACC-10104,interested but later,0.84,Defers a paid plan until a later quarter.
+RPL-0620,ACC-11113,Not interested,0.99,Already committed to another tool.
+RPL-0621,ACC-10793,interested but later,0.97,Defers a discussion until after the reorganization.
+RPL-0622,ACC-10965,Out Of Office/Auto Reply,0.99,Out-of-office message promises a later reply.
+RPL-0623,ACC-10847,Interested,0.96,Asks which paid plan has needed security features.
+RPL-0624,ACC-10156,Ready to Buy,0.89,Requests a specific paid-plan quote and billing term.
+RPL-0625,ACC-10177,Not interested,0.99,Already committed to another tool.
+RPL-0626,ACC-10688,Not interested,0.99,Explicitly declines interest.
+RPL-0627,ACC-10127,Ready to Buy,0.94,Asks how to upgrade the whole team.
+RPL-0628,ACC-10583,interested but later,0.84,Defers a paid plan until a later quarter.
+RPL-0629,ACC-10652,Not interested,0.99,Rules out paying and asks for no follow-up.
+RPL-0630,ACC-11032,Not interested,0.99,Already committed to another tool.
+RPL-0631,ACC-10056,interested but later,0.76,Likes the product but is staying on free for now.
+RPL-0632,ACC-10151,Not interested,0.99,Already committed to another tool.
+RPL-0633,ACC-10429,Out Of Office/Auto Reply,0.99,Out-of-office message promises a later reply.
+RPL-0634,ACC-10764,Not interested,0.99,Explicitly declines interest.
+RPL-0635,ACC-10523,interested but later,0.99,Interested but asks to revisit after the budget freeze.
+RPL-0636,ACC-10488,Not interested,0.99,Already committed to another tool.
+RPL-0637,ACC-10071,Interested,0.97,Says integrations are a deciding factor.
+RPL-0638,ACC-10408,Interested but wrong person,0.99,Redirects the purchase decision to procurement.
+RPL-0639,ACC-10476,interested but later,0.99,Interested but asks to revisit after the budget freeze.
+RPL-0640,ACC-10012,Ready to Buy,0.94,Asks how to upgrade the whole team.
+RPL-0641,ACC-10260,interested but later,0.99,Interested but asks to revisit after the budget freeze.
+RPL-0642,ACC-10930,interested but later,0.76,Likes the product but is staying on free for now.
+RPL-0643,ACC-11115,interested but later,0.97,Defers a discussion until after the reorganization.
+RPL-0644,ACC-10261,interested but later,0.93,Says they may revisit when it becomes a priority.
+RPL-0645,ACC-10550,Not interested,0.99,Rules out paying and asks for no follow-up.
+RPL-0646,ACC-10754,interested but later,0.76,Likes the product but is staying on free for now.
+RPL-0647,ACC-10841,Not interested,0.99,Requests removal from outreach.
+RPL-0648,ACC-10104,interested but later,0.99,Interested but asks to revisit after the budget freeze.
+RPL-0649,ACC-10139,interested but later,0.84,Defers a paid plan until a later quarter.
+RPL-0650,ACC-10215,Interested,0.96,Asks which paid plan has needed security features.
+RPL-0651,ACC-10117,Interested,0.97,Says integrations are a deciding factor.
+RPL-0652,ACC-10973,Out Of Office/Auto Reply,0.91,Temporarily unavailable and promises a reply.
+RPL-0653,ACC-10684,Interested,0.98,Actively compares Notion with another tool.
+RPL-0654,ACC-10287,Interested,0.97,Trials team tools and asks for a comparison.
+RPL-0655,ACC-10987,Interested,0.97,Trials team tools and asks for a comparison.
+RPL-0656,ACC-10287,No team buyers (school),0.95,Classmates seek individual student pricing.
+RPL-0657,ACC-10381,Not interested,0.99,Requests removal from outreach.
+RPL-0658,ACC-11076,Interested,0.98,Actively compares Notion with another tool.
+RPL-0659,ACC-10235,Out Of Office/Auto Reply,0.91,Temporarily unavailable and promises a reply.
+RPL-0660,ACC-10193,Not interested,0.99,Already committed to another tool.
+RPL-0661,ACC-10637,Interested,0.96,Asks which paid plan has needed security features.
+RPL-0662,ACC-10690,Not interested,0.99,Rules out paying and asks for no follow-up.
+RPL-0663,ACC-10501,interested but later,0.76,Likes the product but is staying on free for now.
+RPL-0664,ACC-10822,Not interested,0.99,Chose another tool and declines follow-up.
+RPL-0665,ACC-11042,Interested,0.98,Actively compares Notion with another tool.
+RPL-0666,ACC-11130,Ready to Buy,0.89,Requests a specific paid-plan quote and billing term.
+RPL-0667,ACC-10510,Interested,0.94,Asks about migration from an existing tool.
+RPL-0668,ACC-11140,interested but later,0.96,Suggests revisiting after the planning cycle.
+RPL-0669,ACC-10262,Interested but wrong person,0.99,Redirects the purchase decision to procurement.
+RPL-0670,ACC-10695,Interested,0.97,Says integrations are a deciding factor.
+RPL-0671,ACC-10249,Interested,0.96,Asks which paid plan has needed security features.
+RPL-0672,ACC-10883,Interested,0.90,Asks about a data-residency requirement.
+RPL-0673,ACC-10753,Interested but wrong person,0.95,Forwards the inquiry to the tooling decision-maker.
+RPL-0674,ACC-11078,Ready to Buy,0.89,Finance requests a seat quote by a deadline.
+RPL-0675,ACC-10553,Interested,0.94,Asks about team permissions for security review.
+RPL-0676,ACC-10049,Interested,0.94,Asks about team permissions for security review.
+RPL-0677,ACC-10649,Interested,0.90,Asks about a data-residency requirement.
+RPL-0678,ACC-11126,Ready to Buy,0.94,Asks how to upgrade the whole team.
+RPL-0679,ACC-10928,Interested but wrong person,0.99,Identifies the IT lead as the buyer.
+RPL-0680,ACC-10582,Interested,0.97,Trials team tools and asks for a comparison.
+RPL-0681,ACC-10209,interested but later,0.84,Defers a paid plan until a later quarter.
+RPL-0682,ACC-10760,Interested but wrong person,0.95,Forwards the inquiry to the tooling decision-maker.
+RPL-0683,ACC-10025,interested but later,0.76,Likes the product but is staying on free for now.
+RPL-0684,ACC-11107,Interested but wrong person,0.94,Redirects team purchasing to the ops manager.
+RPL-0685,ACC-10168,Ready to Buy,0.89,Finance requests a seat quote by a deadline.
+RPL-0686,ACC-11028,Interested but wrong person,0.95,Forwards the inquiry to the tooling decision-maker.
+RPL-0687,ACC-10483,interested but later,0.99,Interested but asks to revisit after the budget freeze.
+RPL-0688,ACC-10335,Not interested,0.99,Already committed to another tool.
+RPL-0689,ACC-10943,Interested but wrong person,0.99,Identifies the IT lead as the buyer.
+RPL-0690,ACC-10677,interested but later,0.97,Defers a discussion until after the reorganization.
+RPL-0691,ACC-10023,Interested,0.94,Asks about migration from an existing tool.
+RPL-0692,ACC-10650,Interested,0.94,Asks about migration from an existing tool.
+RPL-0693,ACC-10103,Out Of Office/Auto Reply,0.99,Leave notice promises a later response.
+RPL-0694,ACC-10143,Out Of Office/Auto Reply,0.91,Temporarily unavailable and promises a reply.
+RPL-0695,ACC-10797,Interested,0.94,Asks about team permissions for security review.
+RPL-0696,ACC-10925,interested but later,0.96,Suggests revisiting after the planning cycle.
+RPL-0697,ACC-10034,Interested but wrong person,0.99,Says the office manager makes the decision.
+RPL-0698,ACC-10139,Out Of Office/Auto Reply,0.99,Leave notice promises a later response.
+RPL-0699,ACC-10789,interested but later,0.93,Says they may revisit when it becomes a priority.
+RPL-0700,ACC-10086,Interested but wrong person,0.99,Redirects the purchase decision to procurement.
+RPL-0701,ACC-10760,interested but later,0.96,Suggests revisiting after the planning cycle.
+RPL-0702,ACC-10090,interested but later,0.97,Defers a discussion until after the reorganization.
+RPL-0703,ACC-11184,Interested but wrong person,0.99,Identifies the IT lead as the buyer.
+RPL-0704,ACC-10243,Interested,0.98,Actively compares Notion with another tool.
+RPL-0705,ACC-10875,Out Of Office/Auto Reply,0.99,Automated notice says the mailbox is unmonitored.
+RPL-0706,ACC-11118,Ready to Buy,0.94,Asks how to upgrade the whole team.
+RPL-0707,ACC-10203,Interested,0.90,Asks about a data-residency requirement.
+RPL-0708,ACC-10732,Interested but wrong person,0.99,Identifies the IT lead as the buyer.
+RPL-0709,ACC-10710,Not interested,0.99,Chose another tool and declines follow-up.
+RPL-0710,ACC-10884,Interested,0.97,Trials team tools and asks for a comparison.
+RPL-0711,ACC-11007,Interested but wrong person,0.94,Redirects team purchasing to the ops manager.
+RPL-0712,ACC-10597,Interested,0.96,Asks which paid plan has needed security features.
+RPL-0713,ACC-10942,Interested,0.94,Asks about team permissions for security review.
+RPL-0714,ACC-10636,interested but later,0.99,Interested but asks to revisit after the budget freeze.
+RPL-0715,ACC-10984,interested but later,0.84,Defers a paid plan until a later quarter.
+RPL-0716,ACC-10047,Interested,0.94,Asks about team permissions for security review.
+RPL-0717,ACC-10487,Interested,0.90,Asks about a data-residency requirement.
+RPL-0718,ACC-11073,Interested,0.90,Asks about a data-residency requirement.
+RPL-0719,ACC-11027,Out Of Office/Auto Reply,0.99,Leave notice promises a later response.
+RPL-0720,ACC-10692,Not interested,0.99,Requests removal from outreach.
+RPL-0721,ACC-10235,Out Of Office/Auto Reply,0.99,Leave notice promises a later response.
+RPL-0722,ACC-10618,interested but later,0.93,Says they may revisit when it becomes a priority.
+RPL-0723,ACC-10072,interested but later,0.97,Defers a discussion until after the reorganization.
+RPL-0724,ACC-10943,Interested,0.94,Asks about team permissions for security review.
+RPL-0725,ACC-10007,interested but later,0.84,Defers a paid plan until a later quarter.
+RPL-0726,ACC-10750,Interested but wrong person,0.95,Forwards the inquiry to the tooling decision-maker.
+RPL-0727,ACC-10216,Not interested,0.99,Requests removal from outreach.
+RPL-0728,ACC-10593,Interested,0.96,Asks which paid plan has needed security features.
+RPL-0729,ACC-11180,interested but later,0.93,Says they may revisit when it becomes a priority.
+RPL-0730,ACC-10695,Not interested,0.99,Rules out paying and asks for no follow-up.
+RPL-0731,ACC-10932,Not interested,0.99,Chose another tool and declines follow-up.
+RPL-0732,ACC-10898,interested but later,0.97,Defers a discussion until after the reorganization.
+RPL-0733,ACC-10155,Not interested,0.99,Requests removal from outreach.
+RPL-0734,ACC-10443,interested but later,0.99,Interested but asks to revisit after the budget freeze.
+RPL-0735,ACC-10500,interested but later,0.97,Defers a discussion until after the reorganization.
+RPL-0736,ACC-10370,Interested,0.94,Asks about team permissions for security review.
+RPL-0737,ACC-10845,Interested,0.98,Actively compares Notion with another tool.
+RPL-0738,ACC-11075,Interested but wrong person,0.99,Identifies the IT lead as the buyer.
+RPL-0739,ACC-11127,Interested,0.86,Compares pricing while evaluating alternatives.
+RPL-0740,ACC-10195,Ready to Buy,0.94,Asks how to upgrade the whole team.
+RPL-0741,ACC-10915,Ready to Buy,0.94,Asks how to upgrade the whole team.
+RPL-0742,ACC-10836,Ready to Buy,0.99,Requests an order form and gives a start date.
+RPL-0743,ACC-10733,interested but later,0.99,Interested but asks to revisit after the budget freeze.
+RPL-0744,ACC-10680,interested but later,0.93,Says they may revisit when it becomes a priority.
+RPL-0745,ACC-11171,Ready to Buy,0.89,Finance requests a seat quote by a deadline.
+RPL-0746,ACC-10108,Interested but wrong person,0.95,Forwards the inquiry to the tooling decision-maker.
+RPL-0747,ACC-10431,interested but later,0.84,Defers a paid plan until a later quarter.
+RPL-0748,ACC-10208,interested but later,0.84,Defers a paid plan until a later quarter.
+RPL-0749,ACC-10092,interested but later,0.99,Interested but asks to revisit after the budget freeze.
+RPL-0750,ACC-10592,Not interested,0.99,Requests removal from outreach.
+RPL-0751,ACC-10177,Not interested,0.99,Requests removal from outreach.
+RPL-0752,ACC-10482,interested but later,0.96,Suggests revisiting after the planning cycle.
+RPL-0753,ACC-11034,Interested but wrong person,0.94,Redirects team purchasing to the ops manager.
+RPL-0754,ACC-10462,interested but later,0.76,Likes the product but is staying on free for now.
+RPL-0755,ACC-10880,interested but later,0.97,Defers a discussion until after the reorganization.
+RPL-0756,ACC-10970,Interested but wrong person,0.99,Says the office manager makes the decision.
+RPL-0757,ACC-10334,interested but later,0.96,Suggests revisiting after the planning cycle.
+RPL-0758,ACC-10067,Not interested,0.99,Chose another tool and declines follow-up.
+RPL-0759,ACC-10291,Not interested,0.99,Explicitly declines interest.
+RPL-0760,ACC-11169,Interested,0.94,Asks about team permissions for security review.
+RPL-0761,ACC-10936,Interested but wrong person,0.99,Says the office manager makes the decision.
+RPL-0762,ACC-10324,interested but later,0.84,Defers a paid plan until a later quarter.
+RPL-0763,ACC-10349,Interested but wrong person,0.99,Says the office manager makes the decision.
+RPL-0764,ACC-10844,Interested,0.97,Says integrations are a deciding factor.
+RPL-0765,ACC-10559,Interested,0.97,Trials team tools and asks for a comparison.
+RPL-0766,ACC-10141,interested but later,0.93,Says they may revisit when it becomes a priority.
+RPL-0767,ACC-10773,interested but later,0.84,Defers a paid plan until a later quarter.
+RPL-0768,ACC-10044,No team buyers (school),0.96,Asks for student Plus access for a club.
+RPL-0769,ACC-10797,Ready to Buy,0.89,Requests a specific paid-plan quote and billing term.
+RPL-0770,ACC-10267,Out Of Office/Auto Reply,0.91,Temporarily unavailable and promises a reply.
+RPL-0771,ACC-10381,Ready to Buy,0.89,Requests a specific paid-plan quote and billing term.
+RPL-0772,ACC-10265,Interested,0.86,Compares pricing while evaluating alternatives.
+RPL-0773,ACC-11045,interested but later,0.76,Likes the product but is staying on free for now.
+RPL-0774,ACC-10451,Not interested,0.99,Requests removal from outreach.
+RPL-0775,ACC-10278,Interested but wrong person,0.99,Identifies the IT lead as the buyer.
+RPL-0776,ACC-10331,Interested but wrong person,0.99,Says the office manager makes the decision.
+RPL-0777,ACC-10635,Interested,0.90,Asks about a data-residency requirement.
+RPL-0778,ACC-11179,Interested,0.94,Asks about migration from an existing tool.
+RPL-0779,ACC-10846,Not interested,0.99,Rules out paying and asks for no follow-up.
+RPL-0780,ACC-10975,No team buyers (school),0.96,Asks for per-student pricing for a study group.
+RPL-0781,ACC-10776,interested but later,0.96,Suggests revisiting after the planning cycle.
+RPL-0782,ACC-10722,interested but later,0.76,Likes the product but is staying on free for now.
+RPL-0783,ACC-10472,Interested,0.94,Asks about team permissions for security review.
+RPL-0784,ACC-10355,Not interested,0.99,Chose another tool and declines follow-up.
+RPL-0785,ACC-10780,Not interested,0.99,Rules out paying and asks for no follow-up.
+RPL-0786,ACC-10809,interested but later,0.96,Suggests revisiting after the planning cycle.
+RPL-0787,ACC-11100,Interested but wrong person,0.94,Redirects team purchasing to the ops manager.
+RPL-0788,ACC-10638,interested but later,0.93,Says they may revisit when it becomes a priority.
+RPL-0789,ACC-11046,Interested but wrong person,0.99,Says the office manager makes the decision.
+RPL-0790,ACC-11123,Interested but wrong person,0.95,Forwards the inquiry to the tooling decision-maker.
+RPL-0791,ACC-10126,Interested but wrong person,0.94,Redirects team purchasing to the ops manager.
+RPL-0792,ACC-10712,No team buyers (school),0.95,Classmates seek individual student pricing.
+RPL-0793,ACC-11009,Interested,0.96,Asks which paid plan has needed security features.
+RPL-0794,ACC-10642,interested but later,0.84,Defers a paid plan until a later quarter.
+RPL-0795,ACC-11013,Interested,0.97,Trials team tools and asks for a comparison.
+RPL-0796,ACC-10499,Interested but wrong person,0.99,Says the office manager makes the decision.
+RPL-0797,ACC-10016,Not interested,0.99,Requests removal from outreach.
+RPL-0798,ACC-11076,interested but later,0.99,Interested but asks to revisit after the budget freeze.
+RPL-0799,ACC-10166,interested but later,0.99,Interested but asks to revisit after the budget freeze.
+RPL-0800,ACC-11026,Out Of Office/Auto Reply,0.99,Leave notice promises a later response.
+RPL-0801,ACC-10229,Interested but wrong person,0.95,Forwards the inquiry to the tooling decision-maker.
+RPL-0802,ACC-10492,Out Of Office/Auto Reply,0.99,Out-of-office message promises a later reply.
+RPL-0803,ACC-10343,Out Of Office/Auto Reply,0.99,Out-of-office message promises a later reply.
+RPL-0804,ACC-11162,Ready to Buy,0.94,Asks how to upgrade the whole team.
+RPL-0805,ACC-11028,Not interested,0.99,Requests removal from outreach.
+RPL-0806,ACC-11124,interested but later,0.76,Likes the product but is staying on free for now.
+RPL-0807,ACC-11109,Interested but wrong person,0.95,Forwards the inquiry to the tooling decision-maker.
+RPL-0808,ACC-11094,interested but later,0.76,Likes the product but is staying on free for now.
+RPL-0809,ACC-10904,interested but later,0.76,Likes the product but is staying on free for now.
+RPL-0810,ACC-11092,Not interested,0.99,Explicitly declines interest.
+RPL-0811,ACC-11031,Ready to Buy,0.99,Requests an order form and gives a start date.
+RPL-0812,ACC-10094,Interested,0.90,Asks about a data-residency requirement.
+RPL-0813,ACC-11034,Interested but wrong person,0.95,Forwards the inquiry to the tooling decision-maker.
+RPL-0814,ACC-10294,interested but later,0.97,Defers a discussion until after the reorganization.
+RPL-0815,ACC-10277,interested but later,0.93,Says they may revisit when it becomes a priority.
+RPL-0816,ACC-10801,Ready to Buy,0.94,Asks how to upgrade the whole team.
+RPL-0817,ACC-10164,Interested,0.98,Actively compares Notion with another tool.
+RPL-0818,ACC-11195,interested but later,0.84,Defers a paid plan until a later quarter.
+RPL-0819,ACC-11114,Interested,0.97,Says integrations are a deciding factor.
+RPL-0820,ACC-10334,No team buyers (school),0.96,Asks for per-student pricing for a study group.
+RPL-0821,ACC-10343,Out Of Office/Auto Reply,0.99,Out-of-office message promises a later reply.
+RPL-0822,ACC-10696,Ready to Buy,0.99,States readiness to move and requests a contract.
+RPL-0823,ACC-10352,interested but later,0.76,Likes the product but is staying on free for now.
+RPL-0824,ACC-10020,interested but later,0.76,Likes the product but is staying on free for now.
+RPL-0825,ACC-10646,interested but later,0.93,Says they may revisit when it becomes a priority.
+RPL-0826,ACC-10083,Ready to Buy,0.99,Requests an order form and gives a start date.
+RPL-0827,ACC-10163,Interested,0.97,Trials team tools and asks for a comparison.
+RPL-0828,ACC-10007,Out Of Office/Auto Reply,0.99,Out-of-office message promises a later reply.
+RPL-0829,ACC-10158,Interested,0.97,Trials team tools and asks for a comparison.
+RPL-0830,ACC-10107,Not interested,0.99,Rules out paying and asks for no follow-up.
+RPL-0831,ACC-10472,Out Of Office/Auto Reply,0.99,Out-of-office message promises a later reply.
+RPL-0832,ACC-11135,interested but later,0.97,Defers a discussion until after the reorganization.
+RPL-0833,ACC-10579,Interested,0.90,Asks about a data-residency requirement.
+RPL-0834,ACC-11015,Not interested,0.99,Requests removal from outreach.
+RPL-0835,ACC-10699,Interested,0.96,Asks which paid plan has needed security features.
+RPL-0836,ACC-10022,Interested,0.98,Actively compares Notion with another tool.
+RPL-0837,ACC-10028,Not interested,0.99,Requests removal from outreach.
+RPL-0838,ACC-10733,Interested but wrong person,0.99,Redirects the purchase decision to procurement.
+RPL-0839,ACC-10693,Interested,0.98,Actively compares Notion with another tool.
+RPL-0840,ACC-10511,Ready to Buy,0.99,Requests an order form and gives a start date.
